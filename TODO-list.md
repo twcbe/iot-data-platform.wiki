@@ -1,0 +1,4 @@
+- [x] Initial project setup with test framework and Http client
+- [ ] Implementation with actual APIs
+- [ ] Publish to event stream
+- [ ] Scheduler/Cron implementation to poll APIs periodically
