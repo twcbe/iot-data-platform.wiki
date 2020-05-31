@@ -1,5 +1,5 @@
 - [x] Initial project setup with test framework and Http client
-- [ ] Implementation with actual APIs
+- [x] Implementation with actual APIs
 - [ ] Cache implementation for access token
-- [ ] Publish to event stream
+- [x] Publish to event stream
 - [ ] Scheduler/Cron implementation to poll APIs periodically
